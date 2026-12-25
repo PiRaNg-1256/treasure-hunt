@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SOSC Treasure Hunt</title>
-  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="styles/main">
 </head>
 <body>
   <main>
-    <img id="logo" src="images/logo.png" alt="SOSC logo">
+    <img id="logo" src="assets/logo.png" alt="SOSC logo">
     <h1>Technical Treasure Hunt</h1>
     <p id="status" role="status">The hunt has not started. Something in this project is still broken.</p>
 
@@ -20,6 +20,6 @@
 
     <p id="small-note" hidden></p>
   </main>
-  <script src="script/app.js"></script>
+  <script src="scripts/app"></script>
 </body>
 </html>
