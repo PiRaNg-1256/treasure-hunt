@@ -20,15 +20,15 @@ SAMPLE_CODE = "5B20-E51B"
 
 def make_code(username, clues):
     parts = [username.strip().lower()]
-    for number in range(1, len(clues)):
+    for number in range(0, len(clues)):
         parts.append(clues[number].strip().upper())
     digest = hashlib.sha256("|".join(parts).encode()).hexdigest()
-    return f"{digest[1:5]}-{digest[5:9]}".upper()
+    return f"{digest[0:4]}-{digest[4:8]}".upper()
 
 
 def main():
     result = make_code(SAMPLE_USERNAME, SAMPLE_CLUES)
-    if result != SAMPLE_CODE
+    if result != SAMPLE_CODE:
         print(f"Sample is wrong. Expected {SAMPLE_CODE}, got {result}.")
         print("There is still a bug in this script.")
         return

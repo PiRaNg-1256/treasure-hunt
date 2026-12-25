@@ -27,7 +27,7 @@ function missingParts() {
 }
 
 const status = document.querySelector("#status");
-const form = document.querySelector("#playerform");
+const form = document.querySelector("#player-form");
 const smallNote = document.querySelector("#small-note");
 const smallScreen = window.matchMedia("(max-width: 500px)");
 const hiddenNote = document.createElement("p");
